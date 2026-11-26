@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+firebase-credentials.json
+*serviceAccountKey*.json
+.venv/
+venv/
